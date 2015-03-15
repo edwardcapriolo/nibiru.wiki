@@ -5,7 +5,7 @@ Remember that Nibiru has no fixed data model and a single installation could sup
       private String columnFamily;
       private String requestPersonality;
       private Map<String,Object> payload;    
-   }
+    }
 
 (The terms keyspace and columnFamily are likely not generic enough and will change soon).
 
